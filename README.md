@@ -1,5 +1,7 @@
 # Medhas Academy | Module 14 Capstone
 
+This repository contains two independent capstone projects. For the **Full FDE Engagement Simulation**, start at [fde_engagement/README.md](fde_engagement/README.md). For the **Production Multi-Agent Customer Support** project, follow the instructions below.
+
 ## Production Multi-Agent Customer Support
 
 A runnable customer-support service for order tracking, refund requests, and insurance inquiries. A supervisor routes each request to a focused specialist; typed tools query a simulated backend; SQLite stores session context, working memory, and an audit trail. Refunds are requests only until a supervisor approves them.

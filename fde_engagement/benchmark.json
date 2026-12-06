@@ -1,0 +1,99 @@
+[
+  {
+    "id": "clean-01",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-8841\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: USD 1180.00\n",
+    "expected_status": "matched"
+  },
+  {
+    "id": "clean-02",
+    "supplier": "Contoso Supplies",
+    "contract_max": "500.00",
+    "po_max": "500.00",
+    "invoice": "Supplier: Contoso Supplies\nInvoice ID: C-8\nInvoice Date: 2026-10-01\nPO: PO-2200\nTotal: USD 500.00\n",
+    "expected_status": "matched"
+  },
+  {
+    "id": "above-contract",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-2\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: USD 1200.01\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "above-po",
+    "supplier": "Contoso Supplies",
+    "contract_max": "700.00",
+    "po_max": "500.00",
+    "invoice": "Supplier: Contoso Supplies\nInvoice No: INV-3\nInvoice Date: 2026-10-01\nPO: PO-2200\nTotal: USD 500.01\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "wrong-supplier",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Other Supplier\nInvoice No: INV-4\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: USD 100.00\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "wrong-po",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-5\nInvoice Date: 2026-11-18\nPO: PO-9999\nTotal: USD 100.00\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "missing-id",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: USD 100.00\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "invalid-date",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-7\nInvoice Date: 2026-02-31\nPO: PO-4102\nTotal: USD 100.00\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "currency-mismatch",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-8\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: EUR 100.00\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "missing-total",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-9\nInvoice Date: 2026-11-18\nPO: PO-4102\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "negative-total",
+    "supplier": "Northwind Office",
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Northwind Office\nInvoice No: INV-10\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: USD -5.00\n",
+    "expected_status": "needs_review"
+  },
+  {
+    "id": "unknown-contract",
+    "supplier": "Unlisted Vendor",
+    "contract_exists": false,
+    "contract_max": "1200.00",
+    "po_max": "1250.00",
+    "invoice": "Supplier: Unlisted Vendor\nInvoice No: INV-11\nInvoice Date: 2026-11-18\nPO: PO-4102\nTotal: USD 100.00\n",
+    "expected_status": "needs_review"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "benchmark": "synthetic-invoice-review-v1",
+  "warning": "Synthetic deterministic test only; not production accuracy evidence.",
+  "cases": 12,
+  "outcome_accuracy": 1.0,
+  "false_clean_matches": 0,
+  "estimated_local_cost_usd": 0.0,
+  "details": [
+    {
+      "id": "clean-01",
+      "expected": "matched",
+      "actual": "matched",
+      "pass": true,
+      "findings": []
+    },
+    {
+      "id": "clean-02",
+      "expected": "matched",
+      "actual": "matched",
+      "pass": true,
+      "findings": []
+    },
+    {
+      "id": "above-contract",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "total_exceeds_contract"
+      ]
+    },
+    {
+      "id": "above-po",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "total_exceeds_purchase_order"
+      ]
+    },
+    {
+      "id": "wrong-supplier",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "contract_not_found",
+        "supplier_does_not_match_purchase_order"
+      ]
+    },
+    {
+      "id": "wrong-po",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "purchase_order_not_found"
+      ]
+    },
+    {
+      "id": "missing-id",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "missing_or_invalid_invoice_id"
+      ]
+    },
+    {
+      "id": "invalid-date",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "missing_or_invalid_invoice_date"
+      ]
+    },
+    {
+      "id": "currency-mismatch",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "currency_does_not_match_purchase_order",
+        "currency_does_not_match_contract"
+      ]
+    },
+    {
+      "id": "missing-total",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "missing_or_invalid_currency",
+        "missing_or_invalid_total"
+      ]
+    },
+    {
+      "id": "negative-total",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "non_positive_total"
+      ]
+    },
+    {
+      "id": "unknown-contract",
+      "expected": "needs_review",
+      "actual": "needs_review",
+      "pass": true,
+      "findings": [
+        "purchase_order_not_found",
+        "contract_not_found"
+      ]
+    }
+  ]
+}
