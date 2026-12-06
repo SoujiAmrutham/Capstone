@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.py[cod]
+data/
+eval/.last-run.json
+.venv/

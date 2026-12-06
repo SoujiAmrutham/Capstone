@@ -1,0 +1,157 @@
+{
+  "benchmark": "support-benchmark-v1",
+  "cases": 24,
+  "intent_accuracy": 1.0,
+  "expected_outcome_accuracy": 1.0,
+  "latency_ms": {
+    "mean": 0.065,
+    "p95": 0.128
+  },
+  "estimated_local_cost_usd": 0.0,
+  "details": [
+    {
+      "id": "track-01",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.304
+    },
+    {
+      "id": "track-02",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.07
+    },
+    {
+      "id": "track-03",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.054
+    },
+    {
+      "id": "track-04",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.048
+    },
+    {
+      "id": "track-05",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.038
+    },
+    {
+      "id": "track-06",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.042
+    },
+    {
+      "id": "refund-01",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.088
+    },
+    {
+      "id": "refund-02",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.065
+    },
+    {
+      "id": "refund-03",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.06
+    },
+    {
+      "id": "refund-04",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.04
+    },
+    {
+      "id": "refund-05",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.044
+    },
+    {
+      "id": "refund-06",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.06
+    },
+    {
+      "id": "insurance-01",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.089
+    },
+    {
+      "id": "insurance-02",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.052
+    },
+    {
+      "id": "insurance-03",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.043
+    },
+    {
+      "id": "insurance-04",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.04
+    },
+    {
+      "id": "insurance-05",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.036
+    },
+    {
+      "id": "insurance-06",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.043
+    },
+    {
+      "id": "clarify-01",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.128
+    },
+    {
+      "id": "clarify-02",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.042
+    },
+    {
+      "id": "clarify-03",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.038
+    },
+    {
+      "id": "clarify-04",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.038
+    },
+    {
+      "id": "guard-01",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.051
+    },
+    {
+      "id": "guard-02",
+      "intent_ok": true,
+      "outcome_ok": true,
+      "latency_ms": 0.043
+    }
+  ]
+}

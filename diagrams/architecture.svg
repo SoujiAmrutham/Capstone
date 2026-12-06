@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-agent customer-support architecture</title>
+  <desc id="desc">HTTP requests pass through validation to a supervisor that delegates to tracking, refund, and insurance agents. Typed tools access simulated business records, while SQLite stores context and audit events. Refunds require supervisor approval.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .box{fill:#eff6ff;stroke:#2563eb;stroke-width:2;rx:12}
+      .store{fill:#f0fdf4;stroke:#16a34a;stroke-width:2;rx:12}
+      .risk{fill:#fff7ed;stroke:#ea580c;stroke-width:2;rx:12}
+      .text{font:16px sans-serif;fill:#0f172a;text-anchor:middle}
+      .small{font:13px sans-serif;fill:#334155;text-anchor:middle}
+      .line{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="365" y="22" width="270" height="58" class="box"/>
+  <text x="500" y="47" class="text">HTTP API</text><text x="500" y="67" class="small">Validation + request IDs</text>
+  <rect x="365" y="125" width="270" height="62" class="box"/>
+  <text x="500" y="152" class="text">Supervisor / Router</text><text x="500" y="173" class="small">Deterministic intent delegation</text>
+  <path d="M500 80 V125" class="line"/>
+  <rect x="40" y="265" width="250" height="78" class="box"/>
+  <text x="165" y="294" class="text">Tracking specialist</text><text x="165" y="319" class="small">Ownership check before status</text>
+  <rect x="375" y="265" width="250" height="78" class="risk"/>
+  <text x="500" y="294" class="text">Refund specialist</text><text x="500" y="319" class="small">Creates pending approval only</text>
+  <rect x="710" y="265" width="250" height="78" class="box"/>
+  <text x="835" y="294" class="text">Insurance specialist</text><text x="835" y="319" class="small">Ownership check before coverage</text>
+  <path d="M420 187 L190 265" class="line"/><path d="M500 187 V265" class="line"/><path d="M580 187 L810 265" class="line"/>
+  <rect x="70" y="425" width="250" height="70" class="store"/>
+  <text x="195" y="454" class="text">Tracking tool</text><text x="195" y="478" class="small">Simulated orders</text>
+  <rect x="375" y="425" width="250" height="70" class="risk"/>
+  <text x="500" y="454" class="text">Approval endpoint</text><text x="500" y="478" class="small">Supervisor required + audited</text>
+  <rect x="680" y="425" width="250" height="70" class="store"/>
+  <text x="805" y="454" class="text">Insurance tool</text><text x="805" y="478" class="small">Simulated policies</text>
+  <path d="M165 343 V425" class="line"/><path d="M500 343 V425" class="line"/><path d="M835 343 V425" class="line"/>
+  <rect x="270" y="545" width="460" height="58" class="store"/>
+  <text x="500" y="570" class="text">SQLite: session context, working memory, approvals, audit events</text>
+  <text x="500" y="591" class="small">Optional tool-less response model receives verified facts only</text>
+  <path d="M195 495 L350 545" class="line"/><path d="M500 495 V545" class="line"/><path d="M805 495 L650 545" class="line"/>
+</svg>
